@@ -1,0 +1,8 @@
+# Use the SAME scikit-learn version you trained with in Colab.
+# Check it in Colab with:  import sklearn; print(sklearn.__version__)
+# then change the line below, e.g.  scikit-learn==1.6.1
+scikit-learn
+streamlit
+pandas
+numpy
+joblib
